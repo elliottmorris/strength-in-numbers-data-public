@@ -1,0 +1,21 @@
+label,president,party,cycle,date,days_to_election,meter,zone,nowcast,econ_index,period
+"Truman, 1950",Harry S. Truman,D,1952,1950-12-05,700,56,Toss-up,-0.73,,Past cycles
+"Eisenhower, 1954",Dwight D. Eisenhower,R,1956,1954-12-07,700,66,Tailwinds,6.13,,Past cycles
+"Eisenhower, 1958",Dwight D. Eisenhower,R,1960,1958-12-09,700,36,Headwinds,-2.38,,Past cycles
+"Kennedy, 1962",John F. Kennedy,D,1964,1962-12-04,700,72,Tailwinds,9.8,,Past cycles
+"Johnson, 1966",Lyndon B. Johnson,D,1968,1966-12-06,700,62,Tailwinds,2.33,,Past cycles
+"Nixon, 1970",Richard Nixon,R,1972,1970-12-08,700,50,Toss-up,0.17,,Past cycles
+"Ford, 1974",Gerald Ford,R,1976,1974-12-03,700,40,Toss-up,-2.4,,Past cycles
+"Carter, 1978",Jimmy Carter,D,1980,1978-12-05,700,82,In Command,6.31,,Past cycles
+"Reagan, 1982",Ronald Reagan,R,1984,1982-12-07,700,29,Headwinds,-6.24,-0.7,Past cycles
+"Reagan, 1986",Ronald Reagan,R,1988,1986-12-09,700,36,Headwinds,-1.21,0.22,Past cycles
+"G.H.W. Bush, 1990",George H. W. Bush,R,1992,1990-12-04,700,67,Tailwinds,2.41,-0.6,Past cycles
+"Clinton, 1994",Bill Clinton,D,1996,1994-12-06,700,58,Toss-up,0.13,0.45,Past cycles
+"Clinton, 1998",Bill Clinton,D,2000,1998-12-08,700,70,Tailwinds,5.32,0.31,Past cycles
+"G.W. Bush, 2002",George W. Bush,R,2004,2002-12-03,700,83,In Command,6.16,-0.35,Past cycles
+"G.W. Bush, 2006",George W. Bush,R,2008,2006-12-05,700,18,In Danger,-5.39,-0.02,Past cycles
+"Obama, 2010",Barack Obama,D,2012,2010-12-07,700,45,Toss-up,-2.06,0.22,Past cycles
+"Obama, 2014",Barack Obama,D,2016,2014-12-09,700,32,Headwinds,-1.35,0.11,Past cycles
+"Trump, 2018",Donald Trump,R,2020,2018-12-04,700,40,Toss-up,-3.31,-0.05,Past cycles
+"Biden, 2022",Joe Biden,D,2024,2022-12-06,700,56,Toss-up,-1.22,-0.05,Past cycles
+"Trump, 2026",Donald Trump,R,2028,2026-12-08,700,13,In Danger,-4.85,-0.06,This cycle
