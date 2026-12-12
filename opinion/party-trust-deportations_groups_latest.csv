@@ -1,0 +1,35 @@
+breakdown,group,value,n,note
+Overall,All adults,45.2,1528,
+Party,Democrats,83.3,686,
+Party,Independents,30.3,208,
+Party,Republicans,8.4,634,
+2024 vote,Harris voters,82.7,598,
+2024 vote,Trump voters,8.7,616,
+2024 vote,Did not vote,44.7,228,
+2024 vote,Other,50.2,86,Small sample
+Age,18-29,56.3,236,
+Age,30-44,48.9,365,
+Age,45-64,39.8,534,
+Age,65+,39.7,393,
+Gender,Female,47.7,771,
+Gender,Male,41.5,742,
+Gender,Other,,15,Not shown: fewer than 50 respondents
+Race and ethnicity,White,40.2,946,
+Race and ethnicity,Black,66,160,
+Race and ethnicity,Hispanic,48.9,267,
+Race and ethnicity,AAPI,39.8,88,Small sample
+Race and ethnicity,Other,49.2,67,Small sample
+Education,Some high school or less,,30,Not shown: fewer than 50 respondents
+Education,High school graduate or GED,41,458,
+Education,"Some college, no degree",44,272,
+Education,2-year or associate degree,37.6,141,
+Education,4-year or bachelor degree,47.1,372,
+Education,Post-graduate degree,58.1,255,
+Household income,"Under $50,000",45.1,375,
+Household income,"$50,000 to $100,000",45.4,621,
+Household income,"$100,000 to $150,000",42.6,269,
+Household income,"$150,000 or more",48.2,262,
+Metro status,Metropolitan,46.7,1323,
+Metro status,Non-metro,36.4,194,
+Registered to vote,Registered,45.9,1403,
+Registered to vote,Not registered,38.4,125,

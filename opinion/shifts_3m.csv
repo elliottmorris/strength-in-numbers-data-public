@@ -1,0 +1,35 @@
+title,topic,measure,start_value,start_date,end_value,end_date,change,within_sampling_error,period,chart,slug
+Which party is trusted more on artificial intelligence,"Political parties, Technology",Democratic Party,34.7,2026-09-21,42.3,2026-11-13,7.6,No,Last three months,,party-trust-artificial-intelligence
+Which party is trusted more on prices and inflation,"Political parties, Economy and cost of living",Democratic Party,43.8,2026-08-19,50.4,2026-11-13,6.6,No,Last three months,,party-trust-prices-inflation
+Which party is trusted more on elections and democracy,"Political parties, Democracy and institutions",Democratic Party,46.3,2026-08-19,52.3,2026-11-13,6,No,Last three months,,party-trust-elections-and-democracy
+Trump job approval,Presidential approval,Approve,36.6,2026-08-19,30.8,2026-11-13,-5.9,No,Last three months,,trump-approval
+Which party is trusted more on foreign policy,"Political parties, Foreign policy",Democratic Party,42.6,2026-08-19,48.2,2026-11-13,5.6,No,Last three months,,party-trust-foreign-policy
+Which party would better handle your most important problem,Political parties,Democratic Party,45.8,2026-08-19,51.3,2026-11-13,5.5,No,Last three months,,party-better-on-top-problem
+Which party is trusted more on government funding and social programs,"Political parties, Government spending and taxes",Democratic Party,50.7,2026-08-19,56.2,2026-11-13,5.4,No,Last three months,,party-trust-government-funding-and-social-programs
+Which party is trusted more on immigration,"Political parties, Immigration",Democratic Party,40.8,2026-08-19,46.2,2026-11-13,5.4,No,Last three months,,party-trust-immigration
+Which party is trusted more on health care,"Political parties, Healthcare",Democratic Party,52.7,2026-08-19,57.8,2026-11-13,5.1,No,Last three months,,party-trust-health-care
+Trump approval on prices and inflation,"Presidential approval, Economy and cost of living",Approve,24.3,2026-08-19,19.2,2026-11-13,-5.1,No,Last three months,,trump-approval-prices-inflation
+Trump approval on elections and democracy,"Presidential approval, Democracy and institutions",Approve,36.4,2026-08-19,31.4,2026-11-13,-5,No,Last three months,,trump-approval-elections-and-democracy
+Which party is trusted more on trade with other countries,"Political parties, Economy and cost of living",Democratic Party,44.5,2026-08-19,49.5,2026-11-13,5,No,Last three months,,party-trust-trade-with-other-countries
+Most important problem facing the country,"Economy and cost of living, Democracy and institutions",Prices/inflation,36.7,2026-08-19,41.5,2026-11-13,4.8,No,Last three months,,most-important-problem
+Which party is trusted more on jobs and the economy,"Political parties, Economy and cost of living",Democratic Party,44.8,2026-08-19,49.4,2026-11-13,4.6,No,Last three months,,party-trust-jobs-and-the-economy
+Which party is trusted more on deportations,"Political parties, Immigration",Democratic Party,40.7,2026-08-19,45.2,2026-11-13,4.6,No,Last three months,,party-trust-deportations
+Which party is trusted more on border security,"Political parties, Immigration",Democratic Party,34.1,2026-08-19,38.7,2026-11-13,4.5,No,Last three months,,party-trust-border-security
+Trump approval on health care,"Presidential approval, Healthcare",Approve,31.9,2026-08-19,27.6,2026-11-13,-4.3,No,Last three months,,trump-approval-health-care
+Which party is trusted more on education,"Political parties, Social issues",Democratic Party,49.4,2026-08-19,53.6,2026-11-13,4.2,No,Last three months,,party-trust-education
+Which party is trusted more on crime and public safety,"Political parties, Crime and public safety",Democratic Party,37.8,2026-08-19,41.7,2026-11-13,3.9,No,Last three months,,party-trust-crime-and-public-safety
+Trump approval on education,"Presidential approval, Social issues",Approve,36.4,2026-08-19,33.2,2026-11-13,-3.2,Yes,Last three months,,trump-approval-education
+Most important issues facing the country (up to three),"Economy and cost of living, Democracy and institutions",Prices/inflation,58.7,2026-08-19,61.7,2026-11-13,3,Yes,Last three months,,most-important-issues-top-three
+Trump approval on deportations,"Presidential approval, Immigration",Approve,41.1,2026-08-19,38.4,2026-11-13,-2.6,Yes,Last three months,,trump-approval-deportations
+Direction of the country,Democracy and institutions,"Things are going poorly, and major, disruptive changes are needed",52.1,2026-08-19,54.6,2026-11-13,2.5,Yes,Last three months,,direction-of-country
+2026 generic congressional ballot,Elections and voting,Democratic candidate,49.3,2026-08-19,51.6,2026-10-18,2.3,Yes,Last three months,,generic-ballot-2026
+Trump approval on jobs and the economy,"Presidential approval, Economy and cost of living",Approve,34.8,2026-08-19,32.5,2026-11-13,-2.3,Yes,Last three months,,trump-approval-jobs-and-the-economy
+Which party cares more about people like you,Political parties,Democratic Party,37.4,2026-08-19,39.7,2026-10-18,2.3,Yes,Last three months,,party-cares-about-people-like-you
+Trump approval on immigration,"Presidential approval, Immigration",Approve,41.4,2026-08-19,39.4,2026-11-13,-2,Yes,Last three months,,trump-approval-immigration
+Trump approval on foreign policy,"Presidential approval, Foreign policy",Approve,33,2026-08-19,31,2026-11-13,-1.9,Yes,Last three months,,trump-approval-foreign-policy
+Trump approval on trade with other countries,"Presidential approval, Economy and cost of living",Approve,33.7,2026-08-19,31.8,2026-11-13,-1.9,Yes,Last three months,,trump-approval-trade-with-other-countries
+Congress as a check on Trump or a help to his agenda,Elections and voting,It is more important to elect a Congress that will act as a check and balance on President Trump,55.9,2026-07-16,57.7,2026-10-18,1.8,Yes,Last three months,,congress-check-or-help-trump
+Trump approval on crime and public safety,"Presidential approval, Crime and public safety",Approve,40.8,2026-08-19,42.2,2026-11-13,1.4,Yes,Last three months,,trump-approval-crime-and-public-safety
+Trump approval on government funding and social programs,"Presidential approval, Government spending and taxes",Approve,33.6,2026-08-19,32.2,2026-11-13,-1.3,Yes,Last three months,,trump-approval-government-funding-and-social-programs
+Trump approval on artificial intelligence,"Presidential approval, Technology",Approve,29.7,2026-09-21,28.7,2026-11-13,-1,Yes,Last three months,,trump-approval-artificial-intelligence
+Trump approval on border security,"Presidential approval, Immigration",Approve,45.7,2026-08-19,45.5,2026-11-13,-0.2,Yes,Last three months,,trump-approval-border-security

@@ -1,0 +1,27 @@
+title,topic,measure,start_value,start_date,end_value,end_date,change,within_sampling_error,period,chart,slug
+Most important problem facing the country,"Economy and cost of living, Democracy and institutions",Prices/inflation,29.7,2025-10-29,41.5,2026-11-13,11.8,No,Last 12 months,,most-important-problem
+Trump approval on prices and inflation,"Presidential approval, Economy and cost of living",Approve,30.8,2025-11-14,19.2,2026-11-13,-11.6,No,Last 12 months,,trump-approval-prices-inflation
+Trump approval on foreign policy,"Presidential approval, Foreign policy",Approve,41.9,2025-11-14,31,2026-11-13,-10.8,No,Last 12 months,,trump-approval-foreign-policy
+Trump job approval,Presidential approval,Approve,40.3,2025-11-14,30.8,2026-11-13,-9.5,No,Last 12 months,,trump-approval
+Which party is trusted more on deportations,"Political parties, Immigration",Democratic Party,35.8,2025-10-29,45.2,2026-11-13,9.5,No,Last 12 months,,party-trust-deportations
+Trump approval on trade with other countries,"Presidential approval, Economy and cost of living",Approve,40.9,2025-11-14,31.8,2026-11-13,-9.1,No,Last 12 months,,trump-approval-trade-with-other-countries
+Which party is trusted more on border security,"Political parties, Immigration",Democratic Party,31,2025-10-29,38.7,2026-11-13,7.7,No,Last 12 months,,party-trust-border-security
+Which party is trusted more on immigration,"Political parties, Immigration",Democratic Party,38.9,2025-10-29,46.2,2026-11-13,7.3,No,Last 12 months,,party-trust-immigration
+Trump approval on health care,"Presidential approval, Healthcare",Approve,34,2025-11-14,27.6,2026-11-13,-6.4,No,Last 12 months,,trump-approval-health-care
+Trump approval on border security,"Presidential approval, Immigration",Approve,51.9,2025-11-14,45.5,2026-11-13,-6.4,No,Last 12 months,,trump-approval-border-security
+Trump approval on immigration,"Presidential approval, Immigration",Approve,45.5,2025-11-14,39.4,2026-11-13,-6.1,No,Last 12 months,,trump-approval-immigration
+Which party is trusted more on prices and inflation,"Political parties, Economy and cost of living",Democratic Party,44.3,2025-10-29,50.4,2026-11-13,6.1,No,Last 12 months,,party-trust-prices-inflation
+Trump approval on deportations,"Presidential approval, Immigration",Approve,44.4,2025-11-14,38.4,2026-11-13,-6,No,Last 12 months,,trump-approval-deportations
+Which party is trusted more on foreign policy,"Political parties, Foreign policy",Democratic Party,42.2,2025-10-29,48.2,2026-11-13,6,No,Last 12 months,,party-trust-foreign-policy
+Trump approval on jobs and the economy,"Presidential approval, Economy and cost of living",Approve,38.4,2025-11-14,32.5,2026-11-13,-5.9,No,Last 12 months,,trump-approval-jobs-and-the-economy
+Trump approval on education,"Presidential approval, Social issues",Approve,39,2025-11-14,33.2,2026-11-13,-5.9,No,Last 12 months,,trump-approval-education
+Which party would better handle your most important problem,Political parties,Democratic Party,46,2025-10-29,51.3,2026-11-13,5.2,No,Last 12 months,,party-better-on-top-problem
+Which party is trusted more on jobs and the economy,"Political parties, Economy and cost of living",Democratic Party,44.3,2025-10-29,49.4,2026-11-13,5,No,Last 12 months,,party-trust-jobs-and-the-economy
+Which party is trusted more on health care,"Political parties, Healthcare",Democratic Party,53.3,2025-10-29,57.8,2026-11-13,4.4,No,Last 12 months,,party-trust-health-care
+Trump approval on crime and public safety,"Presidential approval, Crime and public safety",Approve,46.6,2025-11-14,42.2,2026-11-13,-4.4,No,Last 12 months,,trump-approval-crime-and-public-safety
+Trump approval on government funding and social programs,"Presidential approval, Government spending and taxes",Approve,36.6,2025-11-14,32.2,2026-11-13,-4.4,No,Last 12 months,,trump-approval-government-funding-and-social-programs
+Which party is trusted more on trade with other countries,"Political parties, Economy and cost of living",Democratic Party,45.3,2025-10-29,49.5,2026-11-13,4.2,No,Last 12 months,,party-trust-trade-with-other-countries
+Which party is trusted more on crime and public safety,"Political parties, Crime and public safety",Democratic Party,37.6,2025-10-29,41.7,2026-11-13,4.1,No,Last 12 months,,party-trust-crime-and-public-safety
+Which party is trusted more on government funding and social programs,"Political parties, Government spending and taxes",Democratic Party,52.9,2025-10-29,56.2,2026-11-13,3.3,Yes,Last 12 months,,party-trust-government-funding-and-social-programs
+2026 generic congressional ballot,Elections and voting,Democratic candidate,48.6,2025-11-14,51.6,2026-10-18,3,Yes,Last 12 months,,generic-ballot-2026
+Which party is trusted more on education,"Political parties, Social issues",Democratic Party,51,2025-10-29,53.6,2026-11-13,2.6,Yes,Last 12 months,,party-trust-education
