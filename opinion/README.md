@@ -9,6 +9,8 @@ Results from the monthly Strength In Numbers/Verasight poll of U.S. adults: nati
 | `<slug>_trend.csv` | National trend for one series, one row per wave, one column per response |
 | `<slug>_party.csv` | The headline response by party, one row per wave |
 | `<slug>_groups_latest.csv` | The headline response in every group, latest wave |
+| `trump-approval_issues_net.csv`, `party-trust_issues_net.csv` | Net approval and net party trust on each issue, latest wave |
+| `trump-approval_issues_net_trend.csv`, `party-trust_issues_net_trend.csv` | The same nets over time, one column per issue |
 | `index.csv`, `featured.csv`, `recent.csv` | Latest value and change for each series |
 | `shifts_3m.csv`, `shifts_6m.csv`, `shifts_12m.csv`, `shifts_ytd.csv` | Largest measured shifts in each series' headline response |
 
