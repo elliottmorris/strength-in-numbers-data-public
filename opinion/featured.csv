@@ -1,5 +1,5 @@
-title,measure,latest,change,previous_field_end,field_dates,n,chart,slug
-Direction of the country,"Things are going poorly, and major, disruptive changes are needed",54.6,3.3,2026-10-18,"Nov. 11–13, 2026",1528,,direction-of-country
-2026 generic congressional ballot,Democratic candidate,51.6,1.2,2026-09-21,"Oct. 13–18, 2026",1824,,generic-ballot-2026
-Most important problem facing the country,Prices/inflation,41.5,2.1,2026-10-18,"Nov. 11–13, 2026",1528,,most-important-problem
-Trump job approval,Approve,30.8,-3.2,2026-10-18,"Nov. 11–13, 2026",1528,,trump-approval
+title,measure,latest,change,previous_field_end,field_dates,n,chart,trend,slug
+Direction of the country,"Things are going poorly, and major, disruptive changes are needed",54.6,3.3,2026-10-18,"Nov. 11–13, 2026",1528,https://datawrapper.dwcdn.net/E2quP/,[See the trend](https://datawrapper.dwcdn.net/E2quP/),direction-of-country
+2026 generic congressional ballot,Democratic candidate,51.6,1.2,2026-09-21,"Oct. 13–18, 2026",1824,https://datawrapper.dwcdn.net/iZwHC/,[See the trend](https://datawrapper.dwcdn.net/iZwHC/),generic-ballot-2026
+Most important problem facing the country,Prices/inflation,41.5,2.1,2026-10-18,"Nov. 11–13, 2026",1528,https://datawrapper.dwcdn.net/rzK3y/,[See the trend](https://datawrapper.dwcdn.net/rzK3y/),most-important-problem
+Trump job approval,Approve,30.8,-3.2,2026-10-18,"Nov. 11–13, 2026",1528,https://datawrapper.dwcdn.net/A3JoZ/,[See the trend](https://datawrapper.dwcdn.net/A3JoZ/),trump-approval
