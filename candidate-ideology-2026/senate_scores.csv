@@ -1,0 +1,65 @@
+state,candidate,party,scored_with,score,score_lo95,score_hi95,comparisons
+AK,Mary Peltola,D,Democrats,1.48,1.20,1.76,124
+AK,Dan Sullivan,R,Republicans,0.71,0.47,0.95,124
+AL,Everett W. Wess,D,Democrats,0.43,0.21,0.65,124
+AL,Barry Moore,R,Republicans,-1.89,-2.28,-1.50,124
+AR,Hallie Shoffner,D,Democrats,0.33,0.11,0.56,124
+AR,Tom Cotton,R,Republicans,-1.02,-1.27,-0.78,124
+CO,John Hickenlooper,D,Democrats,0.71,0.48,0.94,124
+CO,Mark Baisley,R,Republicans,-0.66,-0.89,-0.43,124
+DE,Christopher A. Coons,D,Democrats,0.38,0.16,0.60,124
+DE,Michael Katz,R,Republicans,1.54,1.24,1.85,124
+FL,Angela Nixon,D,Democrats,-1.89,-2.25,-1.53,124
+FL,Ashley Moody,R,Republicans,-0.16,-0.39,0.08,124
+GA,Jon Ossoff,D,Democrats,0.38,0.16,0.60,124
+GA,Mike Collins,R,Republicans,-0.94,-1.18,-0.71,124
+IA,Josh Turek,D,Democrats,0.05,-0.17,0.27,124
+IA,Ashley Hinson,R,Republicans,0.58,0.33,0.82,124
+ID,Todd Achilles,I,Democrats,1.67,1.36,1.97,124
+ID,Jim Risch,R,Republicans,-1.22,-1.48,-0.96,124
+IL,Juliana Stratton,D,Democrats,-0.88,-1.12,-0.64,124
+IL,Don Tracy,R,Republicans,1.06,0.80,1.32,124
+KS,Adam Hamilton,D,Democrats,1.10,0.85,1.35,124
+KS,Roger Marshall,R,Republicans,-0.97,-1.21,-0.73,124
+KY,Charles Booker,D,Democrats,-0.64,-0.86,-0.41,124
+KY,Andy Barr,R,Republicans,-0.37,-0.60,-0.14,124
+MA,Ed Markey,D,Democrats,-1.27,-1.53,-1.01,124
+MA,John Deaton,R,Republicans,1.85,1.50,2.20,124
+ME,Troy Jackson,D,Democrats,-1.34,-1.60,-1.08,124
+ME,Susan Collins,R,Republicans,1.85,1.50,2.20,124
+MI,Abdul El-Sayed,D,Democrats,-1.66,-1.96,-1.35,124
+MI,Mike Rogers,R,Republicans,0.71,0.47,0.95,124
+MN,Peggy Flanagan,D,Democrats,-1.34,-1.60,-1.08,124
+MN,Michele Tafoya,R,Republicans,0.44,0.20,0.68,124
+MS,Scott Colom,D,Democrats,1.29,1.03,1.55,124
+MS,Cindy Hyde-Smith,R,Republicans,-0.69,-0.92,-0.45,124
+NC,Roy Cooper,D,Democrats,1.04,0.80,1.28,124
+NC,Michael Whatley,R,Republicans,-0.39,-0.62,-0.16,124
+NE,Dan Osborn,I,Democrats,1.90,1.54,2.26,124
+NE,Pete Ricketts,R,Republicans,-0.51,-0.73,-0.28,124
+NH,Chris Pappas,D,Democrats,0.71,0.48,0.94,124
+NH,John Sununu,R,Republicans,1.38,1.09,1.66,124
+NJ,Cory Booker,D,Democrats,-0.53,-0.76,-0.30,124
+NJ,Justin Murphy,R,Republicans,-0.28,-0.51,-0.05,124
+NM,Ben Ray Luján,D,Democrats,-0.23,-0.45,-0.01,124
+NM,Larry Marker,R,Republicans,-0.94,-1.18,-0.71,124
+OH,Sherrod Brown,D,Democrats,-0.43,-0.65,-0.20,124
+OH,Jon Husted,R,Republicans,0.34,0.10,0.57,124
+OK,N'Kiyla Jasmine Thomas,D,Democrats,-0.91,-1.15,-0.67,124
+OK,Kevin Hern,R,Republicans,-1.32,-1.59,-1.06,124
+OR,Jeff Merkley,D,Democrats,-1.14,-1.39,-0.90,124
+OR,David Brock Smith,R,Republicans,1.19,0.92,1.46,124
+RI,Jack Reed,D,Democrats,-0.28,-0.50,-0.06,124
+RI,Ray McKay,R,Republicans,0.04,-0.19,0.28,124
+SC,Annie Andrews,D,Democrats,-0.04,-0.26,0.18,124
+SC,Darline Graham Nordone,R,Republicans,-0.01,-0.24,0.23,124
+SD,Brian Bengs,I,Democrats,1.10,0.85,1.35,124
+SD,Mike Rounds,R,Republicans,0.74,0.49,0.98,124
+TN,Marquita Bradshaw,D,Democrats,-0.77,-1.00,-0.54,124
+TN,Bill Hagerty,R,Republicans,-0.59,-0.83,-0.36,124
+TX,James Talarico,D,Democrats,-0.07,-0.28,0.15,124
+TX,Ken Paxton,R,Republicans,-1.63,-1.95,-1.31,124
+VA,Mark Warner,D,Democrats,0.79,0.56,1.02,124
+VA,Bert Mizusawa,R,Republicans,0.20,-0.03,0.44,124
+WV,Rachel Fetty Anderson,D,Democrats,0.03,-0.19,0.25,124
+WV,Shelley Moore Capito,R,Republicans,0.97,0.71,1.22,124
