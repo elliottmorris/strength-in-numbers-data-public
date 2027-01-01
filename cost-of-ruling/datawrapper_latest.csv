@@ -1,4 +1,4 @@
 as_of,next_election,office,nowcast,nowcast_lo90,nowcast_hi90,forecast_mean,forecast_lo80,forecast_hi80,forecast_lo90,forecast_hi90,meter,zone,meter_1w_ago,meter_1m_ago,skill_note
-2026-12-31,2028-11-07,Headline (average),-5.06,-9.54,-0.59,-4.6,-9.67,0.48,-11.22,2.03,12,In Danger,12,13,"This far out, the headline forecast is mostly the historical base rate."
-2026-12-31,2028-11-07,House,-7.5,-14.53,-0.46,-7.47,-12.86,-2.06,-14.47,-0.42,4,In Danger,4,5,
-2026-12-31,2028-11-07,President,-2.63,-8.09,2.83,-1.73,-8.35,4.89,-10.36,6.91,37,Headwinds,36,37,"This far out, the presidential number is mostly the historical base rate."
+2027-01-01,2028-11-07,Headline (average),-5.08,-9.56,-0.6,-4.61,-9.69,0.47,-11.23,2.02,12,In Danger,12,13,"This far out, the headline forecast is mostly the historical base rate."
+2027-01-01,2028-11-07,House,-7.51,-14.56,-0.47,-7.48,-12.87,-2.07,-14.48,-0.43,4,In Danger,4,5,
+2027-01-01,2028-11-07,President,-2.65,-8.12,2.81,-1.74,-8.36,4.88,-10.37,6.89,36,Headwinds,36,37,"This far out, the presidential number is mostly the historical base rate."
